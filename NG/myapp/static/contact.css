@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana;
+    background-color: honeydew;
+}
+header {
+    background-color: darkslategray;
+    color: mintcream;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid mediumseagreen;
+}
+header h1 {
+    font-family: Georgia;
+    font-size: 38px;
+    margin: 10px;
+    letter-spacing: 2px;
+}
+header p {
+    font-style: italic;
+}
+nav {
+    background-color: mintcream;
+    text-align: center;
+    padding: 18px;
+}
+nav a {
+    color: darkslategray;
+    text-decoration: none;
+    margin: 6px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+nav a:hover {
+    background-color: darkslategray;
+    color: white;
+}
+.contact {
+    text-align: center;
+    padding: 25px;
+    width: 450px;
+    max-width: 80%;
+    margin: 40px auto;
+    background-color: white;
+    border: 2px solid mediumseagreen;
+    border-top: 8px solid darkslategray;
+    border-radius: 15px;
+}
+.contact h2 {
+    font-family: Georgia;
+    color: darkslategray;
+    font-size: 28px;
+}
+.contact h3 {
+    font-family: Georgia;
+    color: seagreen;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+.contact p {
+    font-size: 15px;
+    color: dimgray;
+    margin-top: 5px;
+}
+footer {
+    background-color: darkslategray;
+    color: mintcream;
+    text-align: right;
+    padding: 12px 25px;
+    border-top: 5px solid mediumseagreen;
+    font-size: 13px;
+}

@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana;
+    background-color: seashell;
+}
+header {
+    background-color: maroon;
+    color: mistyrose;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid coral;
+}
+header h1 {
+    font-family: Georgia;
+    font-size: 38px;
+    margin: 10px;
+    letter-spacing: 2px;
+}
+header p {
+    font-style: italic;
+}
+nav {
+    background-color: mistyrose;
+    text-align: center;
+    padding: 18px;
+}
+nav a {
+    color: maroon;
+    text-decoration: none;
+    margin: 6px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+nav a:hover {
+    background-color: maroon;
+    color: white;
+}
+.heading {
+    text-align: center;
+    font-family: Georgia;
+    color: maroon;
+    font-size: 30px;
+    margin: 35px;
+}
+.food-container {
+    display: flex;
+    justify-content: space-around;
+}
+.food {
+    background-color: white;
+    width: 15%;
+    padding: 8px;
+    text-align: center;
+    border: 2px solid pink;
+    border-radius: 15px;
+}
+.food:hover {
+    border-color: maroon;
+    background-color: lavenderblush;
+}
+.food img {
+    width: 100%;
+    height: 140px;
+    border-radius: 10px;
+}
+.food h3 {
+    font-family: Georgia;
+    color: maroon;
+    font-size: 17px;
+}
+.food p {
+    color: coral;
+    font-size: 14px;
+    font-weight: bold;
+}
+footer {
+    background-color: maroon;
+    color: mistyrose;
+    text-align: right;
+    padding: 12px 25px;
+    margin-top: 40px;
+    border-top: 5px solid coral;
+    font-size: 13px;
+}

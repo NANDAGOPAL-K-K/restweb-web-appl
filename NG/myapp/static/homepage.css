@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana;
+    background-color: ivory;
+}
+header {
+    background-color: darkolivegreen;
+    color: cornsilk;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid goldenrod;
+}
+header h1 {
+    font-family: Georgia;
+    font-size: 42px;
+    margin: 10px;
+    letter-spacing: 2px;
+}
+header p {
+    font-style: italic;
+}
+nav {
+    background-color: beige;
+    text-align: center;
+    padding: 18px;
+}
+nav a {
+    color: darkolivegreen;
+    text-decoration: none;
+    margin: 6px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+nav a:hover {
+    background-color: darkolivegreen;
+    color: cornsilk;
+}
+.banner {
+    background-image: url("rest.avif");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+}
+.banner h2 {
+    font-family: Georgia;
+    font-size: 40px;
+    margin: 10px;
+    letter-spacing: 2px;
+}
+.banner p {
+    font-size: 21px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+.banner-img {
+    display: block;
+    margin: 0 auto 30px auto;
+    width: 600px;
+    height: 380px;
+    max-width: 90%;
+    border: 4px solid goldenrod;
+    border-radius: 15px;
+}
+.btn {
+    background-color: goldenrod;
+    color: white;
+    padding: 12px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+}
+.btn:hover {
+    background-color: darkolivegreen;
+}
+.content {
+    text-align: center;
+    padding: 30px;
+    margin: 35px auto;
+    width: 70%;
+    background-color: white;
+    border: 2px solid tan;
+    border-radius: 15px;
+}
+.content h2 {
+    font-family: Georgia;
+    color: darkolivegreen;
+}
+.content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: dimgray;
+}
+footer {
+    background-color: darkolivegreen;
+    color: cornsilk;
+    text-align: right;
+    padding: 12px 25px;
+    border-top: 5px solid goldenrod;
+    font-size: 13px;
+}
